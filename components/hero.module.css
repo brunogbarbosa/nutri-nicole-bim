@@ -1,7 +1,7 @@
 .hero { position: relative; isolation: isolate; min-height: 780px; height: 100svh; max-height: 1200px; overflow: hidden; background: #26332a; color: #fdfaf5; }
 .photograph { position: absolute; z-index: -3; inset: 0 0 0 22%; mask-image: linear-gradient(90deg,transparent,#000 16%); }
-.photograph img { object-fit: cover; object-position: 52% 30%; }
-.overlay { position: absolute; z-index: -2; inset: 0; pointer-events: none; background: linear-gradient(90deg,#26332a 0%,#26332af5 22%,#26332abf 39%,#26332a38 65%,#26332a0d 100%),linear-gradient(0deg,#26332af5 0%,#26332a26 26%,transparent 65%); }
+.photograph img { object-fit: cover; object-position: 52% 30%;  filter: brightness(1.05) saturate(1.07); }
+.overlay { position: absolute; z-index: -2; inset: 0; pointer-events: none; background: linear-gradient(90deg,#26332a 0%,#26332ae6 18%,#26332a99 36%,#26332a38 55%,#26332a14 72%,#26332a05 100%),linear-gradient(0deg,#26332ae0 0%,#26332a1a 24%,transparent 55%); }
 .orbit { position: absolute; z-index: -1; top: 10%; bottom: 0; right: 4.5%; height: 96%; width: 47%; color: #e3c3ae; opacity: .27; pointer-events: none; }
 .copy { position: absolute; z-index: 2; left: 7.5%; top: 50%; transform: translateY(-44%); width: 50%; }
 .eyebrow { display: flex; align-items: center; gap: 15px; color: #f0e2d4; font-size: 10px; letter-spacing: .22em; line-height: 1.5; }
@@ -25,11 +25,11 @@
 .bottom > p > span { display: block; text-align: center; margin-top: 5px; font-family: var(--font-body); font-size: 8px; text-transform: uppercase; letter-spacing: .22em; color: #e3c3ae; }
 .edition { color: #e3c3ae; font-size: 8px; letter-spacing: .16em; }
 @media(min-width:1600px) { .copy { left: 9%; } .description { font-size: 16px; max-width: 390px; } .cta { margin-top: 32px; font-size: 14px; padding-left: 30px; gap: 48px; min-height: 68px; } .ctaIcon { height: 50px; flex-basis: 50px; } }
-@media(min-width:701px) and (max-width:1100px) { .hero { min-height: 850px; } .copy { width: 65%; left: 6%; } .heading { font-size: clamp(85px,10.8vw,118px); } .photograph { left: 15%; } .photograph img { object-position: 52% 36%; } .overlay { background: linear-gradient(90deg,#26332af5,#26332abd 36%,#26332a20 80%),linear-gradient(0deg,#26332af5,transparent 65%); } .bottom { left: 6%; right: 6%; } .edition { display: none; } }
+@media(min-width:701px) and (max-width:1100px) { .hero { min-height: 850px; } .copy { width: 65%; left: 6%; } .heading { font-size: clamp(85px,10.8vw,118px); } .photograph { left: 15%; } .photograph img { object-position: 52% 36%; } .overlay { background: linear-gradient(90deg,#26332ae6,#26332a80 36%,#26332a0d 75%),linear-gradient(0deg,#26332ae0,transparent 55%); } .bottom { left: 6%; right: 6%; } .edition { display: none; } }
 @media(max-width:700px) {
   .hero { height: 100svh; min-height: 860px; max-height: 1100px; }
   .photograph { inset: 0 0 auto; height: 78%; mask-image: none; }
-  .photograph img { object-position: 56% 14%; }
+  .photograph img { object-position: 56% 14%;  filter: none; }
   .overlay { background: linear-gradient(0deg,#26332a 0%,#26332a 14%,#26332af0 29%,#26332aa8 46%,#26332a12 73%,transparent 100%),linear-gradient(90deg,#26332a48,transparent 70%); }
   .orbit { top: 80px; right: 4%; height: 68%; width: 90%; opacity: .2; }
   .copy { top: auto; bottom: 122px; left: 7%; right: 7%; width: auto; transform: none; }
@@ -59,7 +59,7 @@
 }
 @media (560px <= width <= 700px) and (max-height: 600px) and (orientation: landscape) {
   .photograph { inset: 0 0 0 15%; height: auto; mask-image: linear-gradient(90deg, transparent, #000 16%); }
-  .overlay { background: linear-gradient(90deg,#26332af5,#26332abd 36%,#26332a20 80%), linear-gradient(0deg,#26332af5,transparent 65%); }
+  .overlay { background: linear-gradient(90deg,#26332ae6,#26332a80 36%,#26332a0d 75%),linear-gradient(0deg,#26332ae0,transparent 55%); }
   .copy { bottom: auto; right: auto; width: 58%; }
   .orbit { top: 10%; height: 96%; width: 47%; }
   .cta { width: auto; }
